@@ -287,7 +287,7 @@
       "correct": 31,
       "date": "2026-11-25"
     },
-    "keyFacts": "—> Insulin Lispro, Wirkungseintritt: 15min , Wirkdauer: 2-5h, Halbwertszeit: 1h",
+    "keyFacts": "—> Insulin Lispro, Wirkungseintritt: 15min , Wirkdauer: 2-5h, Halbwertszeit: \n—> Typ1 Diabetis bekommt eine intensive Therapie",
     "markedWords": [],
     "images": [
       "images/9e9b4a1f-537a-4930-911f-a471ff9d9255.jpg",
@@ -326,7 +326,9 @@
       }
     ],
     "audioNotes": [],
-    "markedFacts": [],
+    "markedFacts": [
+      "—> Typ1 Diabetis bekommt eine intensive Therapie"
+    ],
     "featuredImages": [
       "images/9e9b4a1f-537a-4930-911f-a471ff9d9255.jpg",
       "images/89c1994f-bb7c-4733-b098-d0eb9198c6be.jpg"
@@ -378,15 +380,15 @@
       "correct": 31,
       "date": "2026-11-25"
     },
-    "keyFacts": "—> Biguanide hemmen die Glucoseaufnahme aus dem Darm\n—> Exenatid kann nicht Oral Aufgenommen werden\n—> Liraglutid wirkt länger als Exenatid und bindet besser am GLP1\n—> SGLT2 hemmer immernoch off Label bei DB typ 1\n—> Semaglutid macht eine hohe Gewichtsabnahme\n—> Sufonylharnstoffe und Glinide machen Gewichtserhöhung\n—> Liraglutid besitzt keine Bioverfügbarkeit\n—> Typ1 Diabetis bekommt eine intensive Therapie\n—> Glibenclamid hemmt die ATP sensitive kaliumkanal",
+    "keyFacts": "—> Biguanide hemmen die Glucoseaufnahme aus dem Darm\n—> Exenatid kann nicht Oral Aufgenommen werden\n—> Liraglutid wirkt länger als Exenatid und bindet besser am GLP1\n—> SGLT2 hemmer immernoch off Label bei DB typ 1\n—> Semaglutid macht eine hohe Gewichtsabnahme\n—> Sufonylharnstoffe und Glinide machen Gewichtserhöhung\n—> Liraglutid besitzt keine Bioverfügbarkeit\n—> Glibenclamid hemmt die ATP sensitive kaliumkanal",
     "markedWords": [
       "Semaglutid",
       "Empagliflozin",
       "Exenatid"
     ],
     "images": [
-      "images/248a7bc3-ad9b-4ce3-a543-d7989be3dc7b.jpg",
       "images/62523b9c-19f1-4f30-9409-5dba44ddea24.jpg",
+      "images/248a7bc3-ad9b-4ce3-a543-d7989be3dc7b.jpg",
       "images/bdc0e00d-0a09-432b-86d3-424ec5a5d956.jpg"
     ],
     "questionHistory": [
@@ -426,8 +428,8 @@
       "Semaglutid macht eine hohe Gewichtsabnahme"
     ],
     "featuredImages": [
-      "images/248a7bc3-ad9b-4ce3-a543-d7989be3dc7b.jpg",
-      "images/bdc0e00d-0a09-432b-86d3-424ec5a5d956.jpg"
+      "images/bdc0e00d-0a09-432b-86d3-424ec5a5d956.jpg",
+      "images/62523b9c-19f1-4f30-9409-5dba44ddea24.jpg"
     ]
   },
   {
@@ -981,9 +983,9 @@
       "correct": 27,
       "date": "2026-11-22"
     },
-    "keyFacts": "- HMG-CoA Reduktasehemmer kann man zusammen mit Ezetimib geben\n- Fibrate sind die stärksten Triglycerid Senker\n- Fibrate können Gallensteine machen\n- Fibrate machen die höchste HDL-C erhöhung\n—> HMG-CoA Reduktasehemmer steigern als Nebenwirkung die Plasmatransaminasen",
+    "keyFacts": "- HMG-CoA Reduktasehemmer kann man zusammen mit Ezetimib geben\n- Fibrate sind die stärksten Triglycerid Senker\n- Fibrate können Gallensteine machen\n- Fibrate machen die höchste HDL-C erhöhung\n—> HMG-CoA Reduktasehemmer steigern als Nebenwirkung die Plasmatransaminasen\n—> Ezethemib hemmt NPCL1",
     "images": [
-      "images/f95aa202-7db1-44a3-87c1-5252b55b198a.jpg",
+      "images/c5efd106-fc31-46bb-87b6-0623bb53da67.jpg",
       "images/508a1eb8-e696-460a-af60-ce12c26ede30.jpg"
     ],
     "highlightedMeds": [],
@@ -993,6 +995,10 @@
     "audioNotes": [],
     "markedFacts": [
       "HMG-CoA Reduktasehemmer steigern als Nebenwirkung die Plasmatransaminasen"
+    ],
+    "featuredImages": [
+      "images/508a1eb8-e696-460a-af60-ce12c26ede30.jpg",
+      "images/c5efd106-fc31-46bb-87b6-0623bb53da67.jpg"
     ]
   },
   {
@@ -1171,7 +1177,7 @@
     "name": "Nichtopioide Analgetika",
     "category": "Analgetika",
     "meds": "NSAIDs (Nicht Steroidale Anti-Inflammatorische Drugs):\n  Nicht Selektiven COX hemmer:\n    ASS, Diclofenac, Ibuprofen\n  Selektiven COX 2 Hemmer:\n    Celecoxib \nÜberwiegend Zentral wirkenden COX Hemmer:\n    Paracetamol, Metamizol",
-    "keyFacts": "-ASS hemmt COX 1 und 2 irreversibel\n-Paracetamol macht tödliches Leberkoma\n-Metamizol wirkt Spasmolytisch\n—> COX inhibitoren machen keine Dysmenorhöischen wirkungen\n—> Ibuprofen + Glucocortikoide macht erhöte Gastrointestinale komplikationen\n—> NSAIDs machen keine Hyponatriämie\n—> Die halbwertszeit von Salizylsäure ist dosisabhängig, von ASS nicht\n—> Metamizol wirkt spasmolytisch",
+    "keyFacts": "-ASS hemmt COX 1 und 2 irreversibel\n-Paracetamol macht tödliches Leberkoma\n-Metamizol wirkt Spasmolytisch\n—> COX inhibitoren wirken antidysmenorhoisch\n—> Ibuprofen + Glucocortikoide macht erhöte Gastrointestinale komplikationen\n—> NSAIDs machen keine Hyponatriämie\n—> Die halbwertszeit von Salizylsäure ist dosisabhängig, von ASS nicht\n—> Metamizol wirkt spasmolytisch",
     "markedWords": [
       "ASS",
       "Celecoxib",
@@ -1248,7 +1254,8 @@
       "date": "2026-11-26"
     },
     "markedFacts": [
-      "—> Metamizol wirkt spasmolytisch"
+      "—> Metamizol wirkt spasmolytisch",
+      "—> COX inhibitoren wirken antidysmenorhoisch"
     ],
     "audioNotes": [],
     "featuredImages": [
@@ -1259,7 +1266,7 @@
     "name": "Muskelrelaxanzien",
     "category": "Muskelrelaxanzien",
     "meds": "Zentrale Muskelrelaxanzien:\n    Diazepam, Tizanidin, Baclofen\nPeriphere Muskelrelaxanzien:\n  Nicht-Depolarisierende Muskelrelaxantien (Kompetitiver Antagonismus am nACh/Nicotinergem Acethylcholin Rezeptor/ Curare Typ):\n    Rucoronium\n  Depolarisierenden Muskelrelaxanzien (dauerhafte aktivierung am nAChR):\n    Suxamethonium „Succenylcholin“\n  Myothrope Muskelrelaxantien:\n    Dantrolen\n  Botulinum-Toxin A und B (keine ACh ausschüttung durch splice)",
-    "keyFacts": "—> Dantrolen ist bei Maligne Hyperthermie (z.B durch Suxamethonium) indiziert\n—> Suxamethonium kann initiale Faszikulationen auslösen Curare Typ (Rucoronium) nicht\n—> Dantrolen wirkt direkt an der Muskelzelle und dicht über die Motorische Endplatte\n—> nicht-Depolarisierende Muskelrelaxantien setzen Histamin frei\n—> Succinylcholin kann eine Hyperkaliämie verursachen\n—> Muskelrelaxantien vom Curare Typ können durch Cholinesterase Hemmer antagonisiert werden\n—> Elektromechanischekopplung findet erst ab der Sarkolemm Membran statt",
+    "keyFacts": "—> Dantrolen ist bei Maligne Hyperthermie (z.B durch Suxamethonium) indiziert\n—> Suxamethonium kann initiale Faszikulationen auslösen Curare Typ (Rucoronium) nicht\n—> Dantrolen wirkt direkt an der Muskelzelle und dicht über die Motorische Endplatte\n—> nicht-Depolarisierende Muskelrelaxantien setzen Histamin frei\n—> Succinylcholin kann eine Hyperkaliämie verursachen\n—> Muskelrelaxantien vom Curare Typ können durch Cholinesterase Hemmer (wie Neostigmin, Physostigmin) antagonisiert werden\n—> Elektromechanischekopplung findet erst ab der Sarkolemm Membran statt",
     "markedWords": [
       "Rucoronium",
       "Suxamethonium",
@@ -1317,7 +1324,8 @@
     },
     "audioNotes": [],
     "markedFacts": [
-      "nicht-Depolarisierende Muskelrelaxantien setzen Histamin frei"
+      "nicht-Depolarisierende Muskelrelaxantien setzen Histamin frei",
+      "—> Muskelrelaxantien vom Curare Typ können durch Cholinesterase Hemmer (wie Neostigmin, Physostigmin) antagonisiert werden"
     ],
     "featuredImages": [
       "images/ca28b980-3594-45cc-9e1d-b05f47b18bfc.jpg",
@@ -2343,7 +2351,7 @@
     "name": "Hepatitis-C und Malaria",
     "category": "Antiinfektiva",
     "meds": "Hepatitis-C\n  RNA Polymerase Hemmer\n    Sofosbuvir, Ribavirin\n    NS3/NS4, NS5A, NS5B -Inhibitoren\nMalaria\n  Chinoline (hemmt die bildung von Hämozoin)\n    Chloroquin, Mefloquin, Primaquin (L/H)\n  Artemisine\n  Atovaquon",
-    "keyFacts": "—> Chinole hemmen die demineralisierung von Häm zu Hämozin\n—> Artemisine hemmen die CalciumATPase (PFATP6)\n—> Artemisin ist ein Prodrug\n—> Primaquin wird über Cyp aktiviert\n—> Atovaquon, Chloroquin und Primaquin wirken beim Leberstadium der Malaria\n—> Mefloquin macht depressionen\n—> Primaquin hilft bei Hypnozyten\n—> Atovaquon hemmt Elektronentransport\n—> Chinolone hemmen die bildung von Hämozin",
+    "keyFacts": "—> Chinole hemmen die demineralisierung von Häm zu Hämozin\n—> Artemisine hemmen die CalciumATPase (PFATP6)\n—> Artemisin ist ein Prodrug\n—> Primaquin wird über Cyp aktiviert\n—> Atovaquon und Primaquin wirken beim Leberstadium der Malaria\n—> Mefloquin macht depressionen\n—> Primaquin hilft bei Hypnozyten\n—> Atovaquon hemmt Elektronentransport\n—> Chinolone hemmen die bildung von Hämozin",
     "markedWords": [
       "Artemisine",
       "Malaria",
@@ -2352,13 +2360,12 @@
     "audioNotes": [],
     "markedFacts": [
       "Chinole hemmen die demineralisierung von Häm zu Hämozin",
-      "Atovaquon, Chloroquin und Primaquin wirken beim Leberstadium der Malaria",
       "Artemisine hemmen die CalciumATPase (PFATP6)",
       "Artemisin ist ein Prodrug",
       "Primaquin wird über Cyp aktiviert"
     ],
     "images": [
-      "images/571eb3f6-c383-4a68-ab0b-c2e48e6cacdf.jpg",
+      "images/d1a85206-5652-4ebb-82b4-6afcd829a579.jpg",
       "images/67f77f98-3064-48af-a4d2-60542a68bc19.jpg"
     ],
     "learned": true,
@@ -2396,8 +2403,8 @@
       "date": "2026-11-24"
     },
     "featuredImages": [
-      "images/571eb3f6-c383-4a68-ab0b-c2e48e6cacdf.jpg",
-      "images/67f77f98-3064-48af-a4d2-60542a68bc19.jpg"
+      "images/67f77f98-3064-48af-a4d2-60542a68bc19.jpg",
+      "images/d1a85206-5652-4ebb-82b4-6afcd829a579.jpg"
     ]
   },
   {
@@ -2911,23 +2918,27 @@
     "name": "Mittel zu Therapie obstruktiver Atemwegserkrankungen",
     "category": "Mittel zu Therapie obstruktiver Atemwegserkrankungen",
     "meds": "beta2 Agonisten\n  SABA\n    Salbutamol, Fenoterol, Terbutamin\n  LABA\n    Salmeterol, Formoterol\nMuskarin-Rezeptor\n  SAMA\n    Ipatropium\n  LAMA\n    Tiotropium\nLeukotrien-Antagonist\n    Montelukast\nPDE-4-Hemmer\n    Roflumilast, Theophilin",
-    "keyFacts": "—> Theophilin hemmt PDE-4 und Adenosin\n—> Theophilin wir nurnoch selten verabreicht aufgrund vieler nebenwirkungnen",
+    "keyFacts": "—> Theophilin hemmt PDE-4 und Adenosin\n—> Theophilin wir nurnoch selten verabreicht aufgrund vieler nebenwirkungnen\n—> LABA nie ohne ICS (InhalativeCorticoStereoide)",
     "markedWords": [],
     "audioNotes": [],
     "markedFacts": [
       "Theophilin wir nurnoch selten verabreicht aufgrund vieler nebenwirkungnen"
     ],
     "images": [
-      "images/2ba0e880-8088-4699-99a8-7f113a0e7592.jpg"
+      "images/1ed3b6fa-0967-438d-b8ab-e52a6f6d4315.jpg"
     ],
     "featuredImages": [
-      "images/2ba0e880-8088-4699-99a8-7f113a0e7592.jpg"
+      "images/1ed3b6fa-0967-438d-b8ab-e52a6f6d4315.jpg"
     ],
     "id": 1795557308406,
     "reviews": [
       {
         "score": "green",
         "date": "2026-11-25"
+      },
+      {
+        "score": "green",
+        "date": "2026-11-28"
       }
     ],
     "questionHistory": [
@@ -2951,7 +2962,7 @@
   {
     "name": "AAA",
     "category": "AAA",
-    "meds": "Fehlt Noch:\n\n33. Kortikoide, schilddrüsen\n26. Antibiotika\n23. Klssische Zytostatika\n22. Anfallssuppressiva",
+    "meds": "Fehlt Noch:\n\n33. Kortikoide, schilddrüsen\n23. Klssische Zytostatika !!\n22. Anfallssuppressiva !!",
     "keyFacts": "",
     "markedWords": [],
     "audioNotes": [],
@@ -2964,9 +2975,11 @@
   {
     "name": "Parkinson",
     "category": "Parkinson",
-    "meds": "Levodopa + Decarboxilase Hemmer (hemmen den abbau von L-Dopa außerhalb der Blut/Hirnschranke)\n    Levodopa + Carbidopa\nCOMT Hemmer (hemmen Ebenfalls den L-Dopa abbau vor der Blut/Hirnschranke)\n    Opicapon, Tolcapon\nDopaminrezeptor Agonisten\nNMDA Hemmer \n    Amantadin\nMAO-B Hemmer\n    Rasagilin",
-    "keyFacts": "—> Opicapon hemmt den abbau von L-Dopa nur Periferal wärend Tolcapon den abbau auch ein wenig im ZNS fördert\n—> mann strebt eine kombinationstherapie von wirstoff und abbau inhibitor an um mit maximaler dopa wirkung nur um ZNS der degeneration der substantia nigra entgegen zu wirken\n—> Levodopa + Decarboxilase hemmer verursachen On/Off diskinesien\n—> Ergolinagonist macht Fibrose\n—> hemmung Kompetittiver mCho Rezeptoren ist ebenfalls eine therapie gegen Parkinson\n—> die agonisten wirken an den post-synapsen und umgehen damit die degenerrierte substantia nigra",
-    "markedWords": [],
+    "meds": "Levodopa + Decarboxilase Hemmer (hemmen den abbau von L-Dopa außerhalb der Blut/Hirnschranke)\n    Levodopa + Carbidopa\nCOMT Hemmer (hemmen Ebenfalls den L-Dopa abbau vor der Blut/Hirnschranke)\n    Opicapon, Tolcapon\nDopaminrezeptor Agonisten\n    Bromocriptin\nNMDA Hemmer \n    Amantadin\nMAO-B Hemmer\n    Rasagilin",
+    "keyFacts": "—> Opicapon hemmt den abbau von L-Dopa nur Periferal wärend Tolcapon den abbau auch ein wenig im ZNS fördert\n—> mann strebt eine kombinationstherapie von wirstoff und abbau inhibitor an um mit maximaler dopa wirkung nur um ZNS der degeneration der substantia nigra entgegen zu wirken\n—> Levodopa + Decarboxilase hemmer verursachen On/Off diskinesien\n—> Ergolinagonist macht Fibrose\n—> hemmung Kompetittiver mCho Rezeptoren ist ebenfalls eine therapie gegen Parkinson\n—> die agonisten wirken an den post-synapsen und umgehen damit die degenerrierte substantia nigra\n—> Bromocriptin wirkt emetisch, kann also zu brechreiz führen",
+    "markedWords": [
+      "Bromocriptin"
+    ],
     "audioNotes": [],
     "markedFacts": [
       "Opicapon hemmt den abbau von L-Dopa nur Periferal wärend Tolcapon den abbau auch ein wenig im ZNS fördert",
@@ -3007,5 +3020,48 @@
       "correct": 13,
       "date": "2026-11-27"
     }
+  },
+  {
+    "name": "Antibiotika",
+    "category": "Antibiotika",
+    "meds": "Bektereostatisch\n    Chloramphenicol\n    Linezolid\n    Erythromycin und Azithromycin\n    Clarithromycin\nBakterizid\n    Ciprofloxacin\n    Penicillin G,V\n    Colistin\n    Ceftazidin\n  b-Lactamase\n  Gyrasehemmer\n  Baktereolytisch\n    Meropenem",
+    "keyFacts": "—> Penicillin G ist potenter als V\n—> Penecilin G ist säurestabil\n—> Pifmecillinam hemmt nicht die b-lactamase\n—> Sulfamethoxazol macht keine Hyperglykämie\n—> Meropenem gibt man bei Pseudomonas, es hemmt nicht die Dehydropeptidase\n—> Colistin geht gegen die Zellmembran vor\n—> Ceftazidin kann nicht oral verabreicht werden\n—> b-Lactamase spaltet den b-Lactamring",
+    "markedWords": [],
+    "audioNotes": [],
+    "markedFacts": [
+      "—> Colistin geht gegen die Zellmembran vor",
+      "—> Meropenem gibt man bei Pseudomonas"
+    ],
+    "images": [
+      "images/dcd092a5-e35f-4881-ad06-e70ba16c9744.jpg"
+    ],
+    "featuredImages": [],
+    "id": 1795879309544,
+    "reviews": [],
+    "questionHistory": [
+      {
+        "total": 41,
+        "correct": 30,
+        "date": "2026-11-28"
+      }
+    ],
+    "questionStats": {
+      "total": 41,
+      "correct": 30,
+      "date": "2026-11-28"
+    }
+  },
+  {
+    "name": "Anfallssupressiva",
+    "category": "Anfallssupressiva",
+    "meds": "Bei Antikonvulsiva:\nLamotrigin und Carbamazepin: Natriumkanalblockade.\nEthosuximid: T-Typ-Kalziumkanäle.\nLevetiracetam: synaptisches Vesikelprotein SV2A.\nValproat: mehrere Wirkmechanismen, insbesondere Teratogenität.\nBenzodiazepine: GABA-A-Rezeptor, insbesondere beim Status epilepticus.\nGabapentin und Pregabalin: Alpha-2-Delta-Untereinheit von Kalziumkanälen.",
+    "keyFacts": "",
+    "markedWords": [],
+    "audioNotes": [],
+    "markedFacts": [],
+    "images": [],
+    "featuredImages": [],
+    "id": 1795879357102,
+    "reviews": []
   }
 ]
