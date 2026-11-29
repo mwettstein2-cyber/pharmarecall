@@ -1602,9 +1602,10 @@
     "name": "Lifestyle Drugs",
     "category": "Lifestyle Drugs",
     "meds": "Erektile Dysfunktion Medikamente (Gefäßerweiterung):\n  Prostaglandin Analoga (verhindern de abbau von cAMP):\n    Alprostadil\n  PDE 5 Inhibitoren:\n    Sildenafil, Tadalafil \nAdipositas Medikamente:\n  Lipasehemmer (Gastrointestinale Lipase spaltet keine Fette mehr für die Aufnahme):\n    Orlistat\n  GLP1 Analoga:\n    Liraglutid, Semaglutid\nCanabinoide:\n  Rezeptor Agonisten:\n    Dronabinol\n  Rezeptor Antagonisten:\n    Rimonabant",
-    "keyFacts": "—> Sildenafil kann unerwünscht die PDE 6 hemmen in der Netzhaut wodurch sehstörungen entstehen\n—> Dronabinol hemmt nicht die Gewichtszunahme\n—> Selexipag wirkt am Prostaglindin PD1 Rezeptor und wird bei Pulmonaler hyperthonie eingesetzt",
+    "keyFacts": "—> Sildenafil kann unerwünscht die PDE 6 hemmen in der Netzhaut wodurch sehstörungen entstehen\n—> Dronabinol hemmt nicht die Gewichtszunahme\n—> Selexipag wirkt am Prostaglindin PD1 Rezeptor und wird bei Pulmonaler hyperthonie eingesetzt\n—> Orlistat führt zu Fettstühlen",
     "markedWords": [
-      "Alprostadil"
+      "Alprostadil",
+      "Orlistat"
     ],
     "images": [
       "images/92e6b689-cb88-4539-b3fc-2d4a70cd116d.jpg",
@@ -1653,7 +1654,8 @@
     "markedFacts": [],
     "featuredImages": [
       "images/92e6b689-cb88-4539-b3fc-2d4a70cd116d.jpg"
-    ]
+    ],
+    "ownQuestions": ""
   },
   {
     "name": "Parasympathomimetika und Parasympatholytika",
