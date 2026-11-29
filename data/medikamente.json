@@ -1665,7 +1665,7 @@
     "name": "Parasympathomimetika und Parasympatholytika",
     "category": "Parasympathomimetika und Parasympatholytika",
     "meds": "Muskarin-Rezeptor:\n  Agonisten (Parasympathomimetika):\n    Pilocarpin\n  Antagonisten (Parasympatholytika):\n    Butylscopolamin, Scopolamin\nCholinesterase Hemmer (Parasympathomimetika):\n    Physostigmin, Neostigmin",
-    "keyFacts": "—> Muskarinrezeptoren sind Gi und Gq gekoppelt\n—> Pilocarpin setzt man beim Glaukom ein\n—> Butylscopolamin kann nicht durch die Blut/Hirn Schranke\n—> Butylscopolamin hat eine Geringe Bioverfügbarkeit\n—> Physostigmin und Neostigmin hemmen die Acethylcholinesterase",
+    "keyFacts": "—> Muskarinrezeptoren sind Gi und Gq gekoppelt\n—> Pilocarpin setzt man beim Glaukom ein\n—> Butylscopolamin kann nicht durch die Blut/Hirn Schranke\n—> Butylscopolamin hat eine Geringe orale Bioverfügbarkeit\n—> Physostigmin und Neostigmin hemmen die Acethylcholinesterase",
     "markedWords": [
       "Butylscopolamin",
       "Neostigmin",
@@ -1701,10 +1701,13 @@
       "date": "2026-11-27"
     },
     "audioNotes": [],
-    "markedFacts": [],
+    "markedFacts": [
+      "—> Butylscopolamin hat eine Geringe orale Bioverfügbarkeit"
+    ],
     "featuredImages": [
       "images/b19b2107-0723-4c96-b194-44a6707d3a85.jpg"
-    ]
+    ],
+    "ownQuestions": ""
   },
   {
     "name": "Sympathomimetika",
