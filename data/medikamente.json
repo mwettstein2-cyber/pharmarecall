@@ -3056,7 +3056,9 @@
     "images": [
       "images/dcd092a5-e35f-4881-ad06-e70ba16c9744.jpg"
     ],
-    "featuredImages": [],
+    "featuredImages": [
+      "images/dcd092a5-e35f-4881-ad06-e70ba16c9744.jpg"
+    ],
     "id": 1795879309544,
     "reviews": [],
     "questionHistory": [
@@ -3070,7 +3072,8 @@
       "total": 41,
       "correct": 30,
       "date": "2026-11-28"
-    }
+    },
+    "ownQuestions": ""
   },
   {
     "name": "Anfallssupressiva",
