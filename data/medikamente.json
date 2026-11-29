@@ -2517,7 +2517,8 @@
     ],
     "markedFacts": [
       "Ciclosporin verursacht häufig Einschränkungen der Nierenfunktion",
-      "mTOR inhibitoren führen nicht zu einer hemmung von Calcineurin"
+      "mTOR inhibitoren führen nicht zu einer hemmung von Calcineurin",
+      "—> Tacrolimus bindet an Zytosolischen Rezeptor"
     ],
     "images": [
       "images/9b12786b-e709-43a6-9e60-680e2f350e14.jpg"
@@ -2558,7 +2559,8 @@
     },
     "featuredImages": [
       "images/9b12786b-e709-43a6-9e60-680e2f350e14.jpg"
-    ]
+    ],
+    "ownQuestions": ""
   },
   {
     "name": "Antipsychotika",
