@@ -2355,7 +2355,7 @@
     "name": "Hepatitis-C und Malaria",
     "category": "Antiinfektiva",
     "meds": "Hepatitis-C\n  RNA Polymerase Hemmer\n    Sofosbuvir, Ribavirin\n    NS3/NS4, NS5A, NS5B -Inhibitoren\nMalaria\n  Chinoline (hemmt die bildung von Hämozoin)\n    Chloroquin, Mefloquin, Primaquin (L/H)\n  Artemisine\n  Atovaquon",
-    "keyFacts": "—> Chinole hemmen die demineralisierung von Häm zu Hämozin\n—> Artemisine hemmen die CalciumATPase (PFATP6)\n—> Artemisin ist ein Prodrug\n—> Primaquin wird über Cyp aktiviert\n—> Atovaquon und Primaquin wirken beim Leberstadium der Malaria\n—> Mefloquin macht depressionen\n—> Primaquin hilft bei Hypnozyten\n—> Atovaquon hemmt Elektronentransport\n—> Chinolone hemmen die bildung von Hämozin",
+    "keyFacts": "—> Chinolne hemmen die demineralisierung von Häm zu Hämozin\n—> Artemisine hemmen die CalciumATPase (PFATP6)\n—> Artemisin ist ein Prodrug\n—> Primaquin wird über Cyp2D6 aktiviert hemmt es aber nicht!\n—> Atovaquon und Primaquin wirken beim Leberstadium der Malaria\n—> Mefloquin macht depressionen\n—> Primaquin hilft bei Hypnozyten\n—> Atovaquon hemmt Elektronentransport",
     "markedWords": [
       "Artemisine",
       "Malaria",
@@ -2363,10 +2363,10 @@
     ],
     "audioNotes": [],
     "markedFacts": [
-      "Chinole hemmen die demineralisierung von Häm zu Hämozin",
       "Artemisine hemmen die CalciumATPase (PFATP6)",
       "Artemisin ist ein Prodrug",
-      "Primaquin wird über Cyp aktiviert"
+      "—> Primaquin wird über Cyp2D6 aktiviert hemmt es aber nicht!",
+      "—> Chinolne hemmen die demineralisierung von Häm zu Hämozin"
     ],
     "images": [
       "images/d1a85206-5652-4ebb-82b4-6afcd829a579.jpg",
@@ -2409,7 +2409,8 @@
     "featuredImages": [
       "images/67f77f98-3064-48af-a4d2-60542a68bc19.jpg",
       "images/d1a85206-5652-4ebb-82b4-6afcd829a579.jpg"
-    ]
+    ],
+    "ownQuestions": ""
   },
   {
     "name": "Biopharmaka",
