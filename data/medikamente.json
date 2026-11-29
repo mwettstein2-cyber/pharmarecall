@@ -1966,8 +1966,8 @@
   {
     "name": "Osteoporose und Kalziumhomöostase",
     "category": "Osteoporose und Kalziumhomöostase",
-    "meds": "Pharmaka, die den Knochenabbau hemmen / Osteoklasten Hemmer\n  Bisphosphonate \n  RANKL-Inhibitoren\n    Denosumab",
-    "keyFacts": "—> Denosumab ist für Postmenopausale Frauen\n—> Denosumab hemmt Osteoklasten\n—> Denosumab imitiert die wirkung von Osteoprogerin\n—> Desonumab wirkt nicht vornehmlich osteoanabol",
+    "meds": "Pharmaka, die den Knochenabbau hemmen / Osteoklasten Hemmer\n  Bisphosphonate \n    Alendronat\n  RANKL-Inhibitoren\n    Denosumab",
+    "keyFacts": "—> Denosumab ist für Postmenopausale Frauen\n—> Denosumab hemmt Osteoklasten\n—> Denosumab imitiert die wirkung von Osteoprogerin\n—> Desonumab wirkt nicht vornehmlich osteoanabol\n—> Alendronat hat eine Halbwertszeit von 10Jahren",
     "markedWords": [
       "Denosumab",
       "Bisphosphonate"
@@ -2020,7 +2020,8 @@
     "audioNotes": [],
     "featuredImages": [
       "images/62230718-0e5f-4ec8-8a9d-f501c7f09560.jpg"
-    ]
+    ],
+    "ownQuestions": ""
   },
   {
     "name": "Antiemetika Antivertiginosa",
