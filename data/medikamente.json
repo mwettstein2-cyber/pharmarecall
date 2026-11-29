@@ -2631,7 +2631,7 @@
     "name": "Antihistaminika",
     "category": "Antihistaminika",
     "meds": "1.Generation\n  Doxylamin, Dimenhydrinat\n2.Generation\n  Loratadin",
-    "keyFacts": "—> werden eingesetzt bei Allergien, weniger Schwellung der Nasenschleimhaut\n—> Antihistaminika der zweiten Generation werden zusätzlich eingesetzt bei Reisekrankheiten\n—> eine überdosis mit Doxylamin zeichnet sich durch eine Mydriasis, Tachikardi und aggitierten Erregungszuständen aus\n—> Antihistaminika der 2.Generation wirken nicht Antimuskarinerg",
+    "keyFacts": "—> werden eingesetzt bei Allergien, weniger Schwellung der Nasenschleimhaut\n—> Antihistaminika der ersten Generation werden zusätzlich eingesetzt bei Reisekrankheiten\n—> eine überdosis mit Doxylamin zeichnet sich durch eine Mydriasis, Tachikardi und aggitierten Erregungszuständen aus\n—> Antihistaminika der 2.Generation wirken nicht Antimuskarinerg",
     "markedWords": [
       "Doxylamin"
     ],
@@ -2674,7 +2674,8 @@
     },
     "featuredImages": [
       "images/31e7f9c0-222c-40ae-aa58-787a94e12bc6.jpg"
-    ]
+    ],
+    "ownQuestions": ""
   },
   {
     "name": "Pulmonale Antihyperthonika",
