@@ -2939,7 +2939,7 @@
     "name": "Mittel zu Therapie obstruktiver Atemwegserkrankungen",
     "category": "Mittel zu Therapie obstruktiver Atemwegserkrankungen",
     "meds": "beta2 Agonisten\n  SABA\n    Salbutamol, Fenoterol, Terbutamin\n  LABA\n    Salmeterol, Formoterol\nMuskarin-Rezeptor\n  SAMA\n    Ipatropium\n  LAMA\n    Tiotropium\nLeukotrien-Antagonist\n    Montelukast\nPDE-4-Hemmer\n    Roflumilast, Theophilin",
-    "keyFacts": "—> Theophilin hemmt PDE-4 und Adenosin\n—> Theophilin wir nurnoch selten verabreicht aufgrund vieler nebenwirkungnen\n—> LABA nie ohne ICS (InhalativeCorticoStereoide)",
+    "keyFacts": "—> Theophilin hemmt PDE-4 und Adenosin\n—> Theophilin wir nurnoch selten verabreicht aufgrund vieler nebenwirkungnen\n—> LABA nie ohne ICS (InhalativeCorticoStereoide)\n—> LABA und SABA desensitivieren b2 Rezeptoren, unteranderem deswegen gibt man Glukokortikoide immer vernebelt mit dazu, sie fördern die Expression neuer b2 rezeptoren",
     "markedWords": [],
     "audioNotes": [],
     "markedFacts": [
@@ -2978,7 +2978,8 @@
       "total": 15,
       "correct": 12,
       "date": "2026-11-25"
-    }
+    },
+    "ownQuestions": ""
   },
   {
     "name": "AAA",
