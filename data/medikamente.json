@@ -2553,7 +2553,7 @@
   {
     "name": "Antipsychotika",
     "category": "Antipsychotika",
-    "meds": "1. Generation: D2 Rezeptorblock\n2. Generation: D2 und Serotonin/5HTA Rezeptorblock",
+    "meds": "1. Generation: D2 Rezeptorblock\n2. Generation: D2 und Serotonin/5HTA Rezeptorblock\n\nHochpotent vs Niedrigpotent nochmal anschauen!—> Anti Histamin",
     "keyFacts": "—> Niedrigpotente Antipsychotika machen nicht häufiger Spätdyskinesien, können aber welche verursachen und auch häufiger als 1/10000\n—> Dopamin Blockade macht hyperprolactinämie\n—> D2 Antagonisten wirken nicht Sedierend\n—> Niedrig und Hochpotente Antipsychotika wirken gleich\n—> Niedrigpotente Antipsychotika sedieren stärker als hochpotente\n—> D2 Antagonisten machen keine Orthostatischen Dysregulationen\n—> Antipsychotika machen nicht abhängig\n—> D2 Antagonisten machen keine Antihistaminergen effekte",
     "markedWords": [],
     "audioNotes": [],
@@ -2599,7 +2599,8 @@
     },
     "featuredImages": [
       "images/e61a348a-c35c-4c3a-994d-0876474bb2f9.jpg"
-    ]
+    ],
+    "ownQuestions": ""
   },
   {
     "name": "Pharmakodynamik und Pharmakokinetik",
