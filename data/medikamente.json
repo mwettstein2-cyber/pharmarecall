@@ -1704,7 +1704,12 @@
       "correct": 7,
       "date": "2026-11-27"
     },
-    "audioNotes": [],
+    "audioNotes": [
+      {
+        "word": "Butylscopolamin",
+        "ref": "audio/165d0334-20e8-400c-b996-a0dd39f9e3ab.m4a"
+      }
+    ],
     "markedFacts": [
       "—> Butylscopolamin hat eine Geringe orale Bioverfügbarkeit"
     ],
