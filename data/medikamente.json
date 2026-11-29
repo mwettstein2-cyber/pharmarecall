@@ -1008,7 +1008,7 @@
     "name": "Diuretika",
     "category": "Diuretika",
     "meds": "Schleifendiuretika (Na, Ca, 2Cl -Contransporter): \n    Furosemid, Torasemid\nThiazid-Diuretika: \n    Hodrochlorothiazid, Indapamid, Chlortalidon\nKaliumsparende Diuretika \n  Natriumkanal Blocker: \n    Amilorid, Triamteren\n  Aldosteron Antagonisten (weniger Natrium Transporter): \n    Spironolacton, Eplerenon\nOsmotische Diuretika: \n    Mannitol\nCarboanhydrase Hemmer (weniger Bicarbonat abbau): \n    Acetazolamid, Dorzolamid, Brinzolamid",
-    "keyFacts": "- Furosemid nicht mit Thiazid-Diuretika\n- Thiazide erhöhen das Serum Calzium\n- Furosemid wird aktiv ins Tubuluslumen Sezerniert\n- Schleifendiuretika und Thiazide sind die einziegen Diuretika die Calcium beeinflussen\n—> Spironolacton macht androgenen nebenwirkungen wie Dysmenorhoe und Gynäkomastie\n—> Spironolacton braucht länger als 1h bis zum wirkeintritt\n—> Spironolacton und Triamteren fördern bei die natriurese\n—> Schleifendiuretika fördern die Calziumausscheidung\n—> Eplerenon ist der Selektivere antagonist am Mineralokortikoidrezeptor",
+    "keyFacts": "- Furosemid nicht mit Thiazid-Diuretika\n- Thiazide erhöhen das Serum Calzium\n- Furosemid wird aktiv ins Tubuluslumen Sezerniert\n- Schleifendiuretika und Thiazide sind die einziegen Diuretika die Calcium beeinflussen\n—> Spironolacton macht androgenen nebenwirkungen wie Dysmenorhoe und Gynäkomastie\n—> Spironolacton braucht länger als 1h bis zum wirkeintritt\n—> Spironolacton und Triamteren fördern bei die natriurese\n—> Schleifendiuretika fördern die Calziumausscheidung\n—> Eplerenon ist der Selektivere antagonist am Mineralokortikoidrezeptor\n—> ACE hemmer steigern das Kalium iim blud, da weniger über die Tubuli ausgeschieden werden kann wegen dem erhöten Na+ im Tubulus",
     "images": [
       "images/af07fd79-4d02-49ec-aadb-b4e1ae6d4e47.jpg",
       "images/df7e9ddd-4f49-41bd-8260-0c3d454fcfed.jpg",
@@ -1084,7 +1084,8 @@
     "featuredImages": [
       "images/af07fd79-4d02-49ec-aadb-b4e1ae6d4e47.jpg",
       "images/df7e9ddd-4f49-41bd-8260-0c3d454fcfed.jpg"
-    ]
+    ],
+    "ownQuestions": ""
   },
   {
     "name": "Opioide Analgetika",
