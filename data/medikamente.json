@@ -769,7 +769,7 @@
       "correct": 33,
       "date": "2026-11-26"
     },
-    "keyFacts": "BISOn in METro schaut NEBenbei ARTE",
+    "keyFacts": "BISOn in METro schaut NEBenbei ARTE\n—> wirken positiv Ionotrop und Dromotrop auf Herz durch vermerten Calzium einstrom\n—> können bei vergiftung nicht durch 4-DMAP antagonisiert werden",
     "images": [
       "images/865b425e-ac90-4e84-b4f5-fbc47421348d.jpg"
     ],
@@ -820,7 +820,8 @@
     "markedFacts": [],
     "featuredImages": [
       "images/865b425e-ac90-4e84-b4f5-fbc47421348d.jpg"
-    ]
+    ],
+    "ownQuestions": ""
   },
   {
     "name": "RAAS Inhibitoren",
