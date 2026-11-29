@@ -1546,7 +1546,7 @@
     "name": "Lokalanästhetika",
     "category": "Lokalanästhetika",
     "meds": "Lokalanästhetika vom Estertyp:\n    Cocain \nLokalanästhetika vom Amidtyp (blocker an Spannungsabhängigen Na+ Knälen Intrezellulär):\n    Lidocain, Bupivacain, Articain",
-    "keyFacts": "—> Articain hat einen schnellen wirkeintritt, schneller als 20min\n—> dünne Nerfenfasern sind empfindlicher als dicke nervenfasern für amide\n—> bindungsaffinität von Amiden ist abhänging von der konfirmation des Natriumkanals\n—> Nur der Ester Typ wird von der Cholinesterase abgebaut duhhh\n—> Bubivacain hat das günstigste Nebenwirkungsprofil, aufgrund seiner geringen lipophili",
+    "keyFacts": "—> Articain hat einen schnellen wirkeintritt, schneller als 20min\n—> dünne Nerfenfasern sind empfindlicher als dicke nervenfasern für amide\n—> bindungsaffinität von Amiden ist abhänging von der konfirmation des Natriumkanals\n—> Nur der Ester Typ wird von der Cholinesterase abgebaut duhhh\n—> Bubivacain hat eine lange halbwertszeit und ist sehr Lipophil wesegen es sehr potent ist aber auch Kardiotoxisch wirken kann",
     "markedWords": [],
     "images": [
       "images/b11fbe2c-7f75-441d-95f1-2b884e480e6a.jpg",
@@ -1597,12 +1597,14 @@
     },
     "markedFacts": [
       "Nur der Ester Typ wird von der Cholinesterase abgebaut duhhh",
-      "Articain hat einen schnellen wirkeintritt, schneller als 20min"
+      "Articain hat einen schnellen wirkeintritt, schneller als 20min",
+      "—> Bubivacain hat eine lange halbwertszeit und ist sehr Lipophil wesegen es sehr potent ist aber auch Kardiotoxisch wirken kann"
     ],
     "audioNotes": [],
     "featuredImages": [
       "images/b11fbe2c-7f75-441d-95f1-2b884e480e6a.jpg"
-    ]
+    ],
+    "ownQuestions": ""
   },
   {
     "name": "Lifestyle Drugs",
