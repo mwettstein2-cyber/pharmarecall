@@ -3109,12 +3109,17 @@
   {
     "name": "Kortikoide, Schilddrüse, Sexualhormone",
     "category": "Kortikoide, Schilddrüse, Sexualhormone",
-    "meds": "Schilddrüsenhormone\n    Levothyroxin T4, Liothyronin T3\nGlukokortikoide\n    Prednisolon, Bedesonid\nAromataseinhibitoren\n    Anastrozol",
-    "keyFacts": "—> Glucocortikoide machen keine Thrombopenie, sie Therapieren die Thrombopenie\n—> T4 hat die höhere Konzentration und Halbwertszeit im Körper\n—> T3 ist aktiver und beschleunigt den Stoffwechsel",
+    "meds": "Schilddrüsenhormone\n    Levothyroxin T4, Liothyronin T3\nGlukokortikoide\n    Prednisolon, Bedesonid, Dexamethason\nAromataseinhibitoren\n    Anastrozol\nProgesteron Rezeptormodulator\n    Ulipristal\nSynthetische Östrogene\n    Ethinylestradiol\nTPO/Thyreoperoxidase-Hemmer (Hemmen Oxidation von Iod, dadurch kann die Iodierung nicht mehr stattfinden)\n    Thiamazol",
+    "keyFacts": "—> Glucocortikoide machen keine Thrombopenie, sie Therapieren die Thrombopenie\n—> T4 hat die höhere Konzentration und Halbwertszeit im Körper\n—> T3 ist aktiver und beschleunigt den Stoffwechsel\n—> Schilddrüßenhormone haben ihre Rezeptoren im Zellkern.\n—> Morbus Basedow geht gegen den TSH nicht den Rezeptor von Schilddrüsenhormonen\n—> Dexamethason hat keine Mineralokortikoide Wirkung mehr, allerdings weiterhin eine stoffwechselwirkung\n—> Dexamethason ist das stärkste wirksame Glukokortikoid\n—> Prednisolon ist nicht eigesetzt bei NNR insuffiziens\n—> Ethinylestradiol ist fehl am Platz bei Mono-Hormonersatstherapien\n—> Alle Glukokortikoide steigern das Kardiovaskuläre Risiko und fördern Osteoporose\n—> Ulipristal ist bis 120h nach geschlächtsverkehr einsetzbar",
     "ownQuestions": "",
-    "markedWords": [],
+    "markedWords": [
+      "Dexamethason"
+    ],
     "audioNotes": [],
-    "markedFacts": [],
+    "markedFacts": [
+      "—> Schilddrüßenhormone haben ihre Rezeptoren im Zellkern.",
+      "—> Alle Glukokortikoide steigern das Kardiovaskuläre Risiko und fördern Osteoporose"
+    ],
     "images": [],
     "featuredImages": [],
     "id": 1795967707199,
