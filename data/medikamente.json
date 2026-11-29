@@ -2211,7 +2211,9 @@
       "Triazole"
     ],
     "audioNotes": [],
-    "markedFacts": [],
+    "markedFacts": [
+      "—> Moxifloxacin ist kein Antituberkulotikum"
+    ],
     "images": [
       "images/477732af-466a-4f4a-b567-5e34573f6ca0.jpg"
     ],
@@ -2251,7 +2253,8 @@
     },
     "featuredImages": [
       "images/477732af-466a-4f4a-b567-5e34573f6ca0.jpg"
-    ]
+    ],
+    "ownQuestions": ""
   },
   {
     "name": "Virostatika: Retrovieren",
