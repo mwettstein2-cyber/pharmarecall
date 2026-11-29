@@ -3099,8 +3099,8 @@
   {
     "name": "Kortikoide, Schilddrüse, Sexualhormone",
     "category": "Kortikoide, Schilddrüse, Sexualhormone",
-    "meds": "Glukokortikoide\n    Prednisolon, Bedesonid",
-    "keyFacts": "—> Glucocortikoide machen keine Thrombopenie, sie Therapieren die Thrombopenie",
+    "meds": "Schilddrüsenhormone\n    Levothyroxin T4, Liothyronin T3\nGlukokortikoide\n    Prednisolon, Bedesonid\nAromataseinhibitoren\n    Anastrozol",
+    "keyFacts": "—> Glucocortikoide machen keine Thrombopenie, sie Therapieren die Thrombopenie\n—> T4 hat die höhere Konzentration und Halbwertszeit im Körper\n—> T3 ist aktiver und beschleunigt den Stoffwechsel",
     "ownQuestions": "",
     "markedWords": [],
     "audioNotes": [],
