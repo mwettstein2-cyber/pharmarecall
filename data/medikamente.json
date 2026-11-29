@@ -1096,7 +1096,8 @@
     "markedWords": [
       "Fentanyl",
       "Morphin",
-      "Methylnaltrexon"
+      "Methylnaltrexon",
+      "Levomethadon"
     ],
     "images": [
       "images/0ba61e08-7fab-4b86-b1c3-a3c9d71cabbd.jpg",
@@ -1176,7 +1177,8 @@
     "audioNotes": [],
     "featuredImages": [
       "images/0ba61e08-7fab-4b86-b1c3-a3c9d71cabbd.jpg"
-    ]
+    ],
+    "ownQuestions": ""
   },
   {
     "name": "Nichtopioide Analgetika",
