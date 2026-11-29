@@ -2420,7 +2420,8 @@
     "markedWords": [
       "Basiliximab",
       "M. Crohn",
-      "Tocilizumab"
+      "Tocilizumab",
+      "Vedolizumab"
     ],
     "audioNotes": [
       {
@@ -2474,7 +2475,8 @@
     },
     "featuredImages": [
       "images/030475e7-475d-4ed2-9dea-a7964dac775d.jpg"
-    ]
+    ],
+    "ownQuestions": ""
   },
   {
     "name": "Immunmodulatoren",
