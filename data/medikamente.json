@@ -714,7 +714,7 @@
         "date": "2026-11-26"
       }
     ],
-    "keyFacts": "—> werden nicht mit Beta-Blockern kombiniert!\n—> Nifedipin macht keine negativ Chronotrope Wirkung\n—> Gefäßselektive Ca-Blocker dürfen mit Betablockern kombiniert werden die anderen nicht\n—> ACE und AT1 antagonisten können zu Hyperkaliämie führen",
+    "keyFacts": "—> Nicht Gefäßselektive Kalziumkanalblocker, werden nicht mit Beta-Blockern kombiniert!\n—> Nifedipin macht keine negativ Chronotrope Wirkung\n—> Gefäßselektive Ca-Blocker dürfen mit Betablockern kombiniert werden die anderen nicht\n—> ACE und AT1 antagonisten können zu Hyperkaliämie führen",
     "markedWords": [],
     "images": [
       "images/58508747-7324-4aba-9c20-bff2de06c596.jpg",
@@ -724,7 +724,8 @@
     "markedFacts": [],
     "featuredImages": [
       "images/58508747-7324-4aba-9c20-bff2de06c596.jpg"
-    ]
+    ],
+    "ownQuestions": ""
   },
   {
     "name": "Beta-Blocker (Sympatholytika)",
