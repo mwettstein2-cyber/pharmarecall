@@ -573,7 +573,7 @@
       "correct": 33,
       "date": "2026-11-26"
     },
-    "keyFacts": "—> Doxazosin macht am wahrscheinlichsten eine Reflextachikardie",
+    "keyFacts": "—> Doxazosin macht am wahrscheinlichsten eine Reflextachikardie\n—> Urapidil ist eine a1-blocker und 5HT1-Agonist",
     "images": [
       "images/34d98657-644f-4d82-b223-53da0d1b9739.jpg"
     ],
@@ -620,13 +620,15 @@
       }
     ],
     "markedWords": [
-      "Doxazosin"
+      "Doxazosin",
+      "Urapidil"
     ],
     "audioNotes": [],
     "markedFacts": [],
     "featuredImages": [
       "images/34d98657-644f-4d82-b223-53da0d1b9739.jpg"
-    ]
+    ],
+    "ownQuestions": ""
   },
   {
     "name": "Kalziumkanalblocker/Calciumkanalblocker",
