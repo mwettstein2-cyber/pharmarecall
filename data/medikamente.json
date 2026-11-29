@@ -2503,7 +2503,7 @@
     "name": "Immunmodulatoren",
     "category": "Immunmodulatoren",
     "meds": "Interleukin-2-Synthesehemmer:\n    Ciclosporin, Tacrolimus\nInterleukin-2-Proliferationshemmer:\n  Purin-Inhibitoren\n    Mycophenolatmofetil\n  Pyrimidin-Ihibitoren:\n    Leflunomid (Rheumatoide Arthritis)\nmTOR-Inhibitoren:\n    Sirolimus, Everolimus",
-    "keyFacts": "—> Ciclosporin verursacht häufig Einschränkungen der Nierenfunktion\n—> Ciclosporin wird von CYP450 oxidiert\n—> Leflunomid akomuliert nicht im Fettgewebe\n—> mTOR inhibitoren führen nicht zu einer hemmung von Calcineurin\n—> Tacrolimus bindet an Zytosolischen Rezeptor\n—> Ciclosporin macht gingiva Hyperplasie\n—> Tacrolimus ist ILhemmer ncht mTOR hemmer!!!!\n—> Leflunomid ist gut bei Rheuma",
+    "keyFacts": "—> Ciclosporin verursacht häufig Einschränkungen der Nierenfunktion\n—> Ciclosporin wird von CYP450 oxidiert\n—> Leflunomid akomuliert nicht im Fettgewebe\n—> mTOR inhibitoren führen nicht zu einer hemmung von Calcineurin\n—> Tacrolimus bindet an Zytosolischen Rezeptor\n—> Tacrolimus hemmt Calcineurin, dieses Dephosphoriliert normalerweise NFAT welches dadurch in den Zellkern kann und dort zu IL2 Transkribiert wird\n—> Ciclosporin macht gingiva Hyperplasie\n—> Tacrolimus ist ILhemmer nicht mTOR hemmer!!!!\n—> Leflunomid ist gut bei Rheuma",
     "markedWords": [
       "Leflunomid",
       "Ciclosporin",
