@@ -2354,7 +2354,7 @@
   {
     "name": "Hepatitis-C und Malaria",
     "category": "Antiinfektiva",
-    "meds": "Hepatitis-C\n  RNA Polymerase Hemmer\n    Sofosbuvir, Ribavirin\n    NS3/NS4, NS5A, NS5B -Inhibitoren\nMalaria\n  Chinoline (hemmt die bildung von Hämozoin)\n    Chloroquin, Mefloquin, Primaquin (L/H)\n  Artemisine\n  Atovaquon",
+    "meds": "Hepatitis-C\n  RNA Polymerase Hemmer\n    Sofosbuvir, Ribavirin\n    NS3/NS4, NS5A, NS5B -Inhibitoren\nMalaria\n  Chinoline (hemmt die bildung von Hämozoin)\n    Chloroquin, Mefloquin, Primaquin (L/H)\n  Artemisine (bildung freier radikale mithilfe von Fe2+ am Häm)\n  Atovaquon (hemmt den elektrolyt transport)",
     "keyFacts": "—> Chinolne hemmen die demineralisierung von Häm zu Hämozin\n—> Artemisine hemmen die CalciumATPase (PFATP6)\n—> Artemisin ist ein Prodrug\n—> Primaquin wird über Cyp2D6 aktiviert hemmt es aber nicht!\n—> Atovaquon und Primaquin wirken beim Leberstadium der Malaria\n—> Mefloquin macht depressionen\n—> Primaquin hilft bei Hypnozyten\n—> Atovaquon hemmt Elektronentransport",
     "markedWords": [
       "Artemisine",
