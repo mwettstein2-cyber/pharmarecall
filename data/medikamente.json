@@ -1094,7 +1094,7 @@
     "name": "Opioide Analgetika",
     "category": "Analgetika",
     "meds": "Agonisten an Opioid-Rezeptoren: \n  Morphin-Derivate: \n    Morphin, Codein, Oxycodon\n  Synthetische Opioide: \n    Methadon, Levomethadon, Tramadol, Tilidin, Fentanyl\nGemischt Agonisten/Antagonisten an Opioidrezeptoren: \n    Buprenorphin\nAntagonisten an Opioid/Rezeptoren: \n    Naloxon, Methylnaltrexon",
-    "keyFacts": "-Alfentanyl hat die kürzeste Halbwertszeit\n-Naloxon kann alle Wirkungen von Morphin aufheben nicht aber bei Buprenorphin\n-Methylnaltrexon verhindert nur, die durch Opioide verursachte Obstipation\n—> Morphin macht keinen Husten\n—> Levomethadon führt weniger wahrscheinlich zu einer verlängerten QT-Zeit als Methadon\n—> Methylnaltrexon, Naloxon wirken spasmolytisch und verhindern opstipation",
+    "keyFacts": "—> Remifentanyl hat die kürzeste Halbwertszeit, Alfentanyl kommt danach\n-Naloxon kann alle Wirkungen von Morphin aufheben nicht aber bei Buprenorphin\n-Methylnaltrexon verhindert nur, die durch Opioide verursachte Obstipation\n—> Morphin macht keinen Husten\n—> Levomethadon führt weniger wahrscheinlich zu einer verlängerten QT-Zeit als Methadon\n—> Methylnaltrexon, Naloxon wirken spasmolytisch und verhindern opstipation",
     "markedWords": [
       "Fentanyl",
       "Morphin",
