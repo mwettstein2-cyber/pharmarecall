@@ -2924,8 +2924,15 @@
     "category": "19. Hypnotika, Sedativa, Anxiolytika",
     "meds": "Benzodiazepine (GABAa aktivierung, Cl kanal öffnung)\n  Ultrakurz Wirksame\n    Midazolam\n  Lang Wirksame\n    Diazepam\nZ-Hypnotika (GABAa aktivierung, Cl kanal öffnung)\n    Zopiclon",
     "keyFacts": "—> Benzos wirken nicht analgetisch\n—> Zopiclon wird nur als Schlafmittel eingesetzt und wirkt auch nur sedierend\n—> Benzos wirken Muskelrelaxierend, Antihypnotisch, Antikonvulsiv, Sedativ, Antegrad Amnestisch\n—> Bei längerer gabe von Z-Hypnotikan zeigt sich eine Wirkungsverlust",
-    "markedWords": [],
-    "audioNotes": [],
+    "markedWords": [
+      "Midazolam"
+    ],
+    "audioNotes": [
+      {
+        "word": "Midazolam",
+        "ref": "audio/a206dc79-1300-4433-bb1a-3669fa392823.m4a"
+      }
+    ],
     "markedFacts": [
       "Bei längerer gabe von Z-Hypnotikan zeigt sich eine Wirkungsverlust"
     ],
@@ -2960,7 +2967,8 @@
       "total": 12,
       "correct": 8,
       "date": "2026-11-25"
-    }
+    },
+    "ownQuestions": ""
   },
   {
     "name": "Mittel zu Therapie obstruktiver Atemwegserkrankungen",
