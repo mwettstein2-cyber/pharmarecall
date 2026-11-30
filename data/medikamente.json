@@ -424,7 +424,12 @@
         "date": "2026-11-25"
       }
     ],
-    "audioNotes": [],
+    "audioNotes": [
+      {
+        "word": "Saxagliptin",
+        "ref": "audio/f18dc550-cb8b-495a-bf8a-474b385ad08a.m4a"
+      }
+    ],
     "markedFacts": [
       "Semaglutid macht eine hohe Gewichtsabnahme"
     ],
