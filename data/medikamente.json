@@ -381,7 +381,7 @@
       "correct": 31,
       "date": "2026-11-25"
     },
-    "keyFacts": "—> Biguanide hemmen die Glucoseaufnahme aus dem Darm\n—> Exenatid kann nicht Oral Aufgenommen werden\n—> Liraglutid wirkt länger als Exenatid und bindet besser am GLP1\n—> SGLT2 hemmer immernoch off Label bei DB typ 1\n—> Semaglutid macht eine hohe Gewichtsabnahme\n—> Sufonylharnstoffe und Glinide machen Gewichtserhöhung\n—> Liraglutid besitzt keine Bioverfügbarkeit\n—> Glibenclamid hemmt die ATP sensitive kaliumkanal\n—> Semaglutid kann Oral gegeben werden",
+    "keyFacts": "—> Biguanide hemmen die Glucoseaufnahme aus dem Darm\n—> Exenatid und Liraglutid haben keine Oral Bioverfügbarkeit\n—> Liraglutid wirkt länger als Exenatid und bindet besser am GLP1\n—> SGLT2 hemmer immernoch off Label bei DB typ 1\n—> Semaglutid macht eine hohe Gewichtsabnahme\n—> Sufonylharnstoffe und Glinide machen Gewichtserhöhung\n—> Glibenclamid hemmt die ATP sensitive kaliumkanal\n—> Semaglutid kann Oral gegeben werden",
     "markedWords": [
       "Semaglutid",
       "Empagliflozin",
@@ -431,7 +431,8 @@
       }
     ],
     "markedFacts": [
-      "Semaglutid macht eine hohe Gewichtsabnahme"
+      "Semaglutid macht eine hohe Gewichtsabnahme",
+      "—> Exenatid und Liraglutid haben keine Oral Bioverfügbarkeit"
     ],
     "featuredImages": [
       "images/bdc0e00d-0a09-432b-86d3-424ec5a5d956.jpg",
