@@ -2722,8 +2722,8 @@
   {
     "name": "Pulmonale Antihyperthonika",
     "category": "Antihypertonika",
-    "meds": "ET1-Antagonist (Endothelinrezeptor)\n    Macitentan, Bosenthan\nPDE5-Hemmer\n    Tadalafil",
-    "keyFacts": "—> Macitentan ist ein Endothelinrezeptorantagonist\n—> Ramipril wird nicht eingesetzt bei Pulmonaler Hyperthermie",
+    "meds": "ET1-Antagonist (Endothelinrezeptor)\n    Macitentan, Bosenthan\nPDE5-Hemmer\n    Tadalafil\nGuanylatzyklase Agonist \n    Riociguat",
+    "keyFacts": "—> Macitentan ist ein Endothelinrezeptorantagonist\n—> Ramipril wird nicht eingesetzt bei Pulmonaler Hyperthermie\n—> Riociguat stimmuliert direkt die Guanylatcyklase",
     "markedWords": [
       "Macitentan",
       "Tadalafil"
