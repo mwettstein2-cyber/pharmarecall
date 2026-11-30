@@ -2170,7 +2170,7 @@
     "name": "Intestinale Antiphlogistika",
     "category": "Intestinale Antiphlogistika",
     "meds": "Aminosalizylate (5-Aminosalicylsäure):\n    Sulfasalazin, Mesalazin\nGlukokortikoide:\n    Prednisolon, Budesonid\nD2 Antagonist:\n    Metroclopramid\nMonoklonaler Antikörper\n  Interleukin 12/23 Inhibitoren\n    Ustekinumab",
-    "keyFacts": "—> Morbus Chron 5-Aminosalicylsäure, Salazosulfapyridin\n—> Mesalazin ist der Aktive Metabolit von Sulfasalazin\n—> Sulfasalazin wird durch spaltung aktiviert\n—> Ustekinumab bindet an IL 12/23",
+    "keyFacts": "—> Morbus Chron 5-Aminosalicylsäure, Salazosulfapyridin\n—> Mesalazin ist der Aktive Metabolit von Sulfasalazin\n—> Sulfasalazin wird durch spaltung aktiviert\n—> Ustekinumab bindet an IL 12/23\n—> Metroclopramid ist ein D2 antagonist",
     "markedWords": [
       "Sulfasalazin",
       "Ustekinumab"
@@ -2222,7 +2222,8 @@
     },
     "featuredImages": [
       "images/335e6941-1ae9-4f55-b00d-7c60bafb8b77.jpg"
-    ]
+    ],
+    "ownQuestions": "Wie wirkt Metoclopramid?"
   },
   {
     "name": "Tuberkulostatika und Antimykotika",
