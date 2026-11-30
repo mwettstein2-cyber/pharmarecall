@@ -2217,12 +2217,17 @@
         "total": 10,
         "correct": 8,
         "date": "2026-11-23"
+      },
+      {
+        "total": 10,
+        "correct": 10,
+        "date": "2026-11-30"
       }
     ],
     "questionStats": {
       "total": 10,
-      "correct": 8,
-      "date": "2026-11-23"
+      "correct": 10,
+      "date": "2026-11-30"
     },
     "featuredImages": [
       "images/335e6941-1ae9-4f55-b00d-7c60bafb8b77.jpg"
