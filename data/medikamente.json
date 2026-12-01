@@ -732,11 +732,13 @@
       "images/ff2c542e-87e4-497a-849c-3e793d2bb65a.jpg"
     ],
     "audioNotes": [],
-    "markedFacts": [],
+    "markedFacts": [
+      "—> Nicht Gefäßselektive Kalziumkanalblocker, werden nicht mit Beta-Blockern kombiniert!"
+    ],
     "featuredImages": [
       "images/58508747-7324-4aba-9c20-bff2de06c596.jpg"
     ],
-    "ownQuestions": ""
+    "ownQuestions": "Welche Kalziumkanalblocker dürfen mit beta-Blockern gegeben werden und welche nicht?"
   },
   {
     "name": "Beta-Blocker (Sympatholytika)",
