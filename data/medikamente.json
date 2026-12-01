@@ -49,7 +49,7 @@
       "correct": 19,
       "date": "2026-11-27"
     },
-    "keyFacts": "—‎> ass, clopidogrel und prasugrel hemmen irreversibel\n—> ticagrelor kann oral gegeben werden und ist kein prodrug, muss daher nicht abgebaut werden um den Rezeptor P2Y12 zu hemmen\n—> Prasugrel hat ein höheres Blutungsrisiko gegenüber Clopidogrel weil es stärker wirkt",
+    "keyFacts": "—‎> ass, clopidogrel und prasugrel hemmen irreversibel\n—> ticagrelor kann oral gegeben werden\n—> ASS und Ticagrelor sind keine Prodrugs\n—> Prasugrel hat ein höheres Blutungsrisiko gegenüber Clopidogrel weil es stärker wirkt",
     "highlightedMeds": [],
     "images": [
       "images/32a0f5c2-ee5a-4afd-a97b-140577b46d89.jpg"
@@ -65,7 +65,7 @@
       }
     ],
     "markedFacts": [
-      "—> ticagrelor kann oral gegeben werden und ist kein prodrug, muss daher nicht abgebaut werden um den Rezeptor P2Y12 zu hemmen"
+      "ticagrelor kann oral gegeben werden"
     ],
     "featuredImages": [
       "images/32a0f5c2-ee5a-4afd-a97b-140577b46d89.jpg"
@@ -87,7 +87,7 @@
         "date": "2026-11-27"
       }
     ],
-    "ownQuestions": "An welchen Rezeptor dockt Ticagrelor und gegenüber welcher Substanz wirkt er antagonistisch?"
+    "ownQuestions": "An welchen Rezeptor dockt Ticagrelor und gegenüber welcher Substanz wirkt er antagonistisch?\nWelche Thrombozytenaggregationshemmer sind Prodrugs?"
   },
   {
     "name": "Oralen Antikoagulanzien",
