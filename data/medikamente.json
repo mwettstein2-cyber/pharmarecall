@@ -1287,8 +1287,8 @@
   {
     "name": "Muskelrelaxanzien",
     "category": "Muskelrelaxanzien",
-    "meds": "Zentrale Muskelrelaxanzien:\n    Diazepam, Tizanidin, Baclofen\nPeriphere Muskelrelaxanzien:\n  Nicht-Depolarisierende Muskelrelaxantien (Kompetitiver Antagonismus am nACh/Nicotinergem Acethylcholin Rezeptor/ Curare Typ):\n    Rucoronium\n  Depolarisierenden Muskelrelaxanzien (dauerhafte aktivierung am nAChR):\n    Suxamethonium „Succenylcholin“\n  Myothrope Muskelrelaxantien:\n    Dantrolen\n  Botulinum-Toxin A und B (keine ACh ausschüttung durch splice)",
-    "keyFacts": "—> Dantrolen ist bei Maligne Hyperthermie (z.B durch Suxamethonium) indiziert\n—> Suxamethonium kann initiale Faszikulationen auslösen Curare Typ (Rucoronium) nicht\n—> Dantrolen wirkt direkt an der Muskelzelle und dicht über die Motorische Endplatte\n—> nicht-Depolarisierende Muskelrelaxantien setzen Histamin frei\n—> Succinylcholin kann eine Hyperkaliämie verursachen\n—> Muskelrelaxantien vom Curare Typ können durch Cholinesterase Hemmer (wie Neostigmin, Physostigmin) antagonisiert werden\n—> Elektromechanischekopplung findet erst ab der Sarkolemm Membran statt",
+    "meds": "Zentrale Muskelrelaxanzien:\n    Diazepam, Tizanidin, Baclofen\nPeriphere Muskelrelaxanzien:\n  Nicht-Depolarisierende Muskelrelaxantien, Kompetitiver Antagonismus am nACh/Nicotinergem Acethylcholin Rezeptor/ Curare Typ:\n    Rucoronium\n  Depolarisierenden Muskelrelaxanzien (dauerhafte aktivierung am nAChR):\n    Suxamethonium „Succenylcholin“\n  Myothrope Muskelrelaxantien:\n    Dantrolen\n  Botulinum-Toxin A und B keine ACh ausschüttung durch splice",
+    "keyFacts": "—> Dantrolen ist bei Maligne Hyperthermie (z.B durch Suxamethonium) indiziert\n—> Suxamethonium kann initiale Faszikulationen auslösen Curare Typ (Rucoronium) nicht\n—> Dantrolen wirkt direkt an der Muskelzelle und dicht über die Motorische Endplatte\n—> nicht-Depolarisierende Muskelrelaxantien setzen Histamin frei\n—> Succinylcholin kann eine Hyperkaliämie verursachen\n—> Muskelrelaxantien vom Curare Typ können durch Cholinesterase Hemmer (wie Neostigmin, Physostigmin) antagonisiert werden\n—> Elektromechanischekopplung findet erst ab der Sarkolemm Membran statt\n—> Depolarisierende und Nicht-Depolarisierende setzten am nM Rezeptor an, welcher eine Na+ und K+ Ionenkanal steuert",
     "markedWords": [
       "Rucoronium",
       "Suxamethonium",
@@ -1347,13 +1347,15 @@
     "audioNotes": [],
     "markedFacts": [
       "nicht-Depolarisierende Muskelrelaxantien setzen Histamin frei",
-      "—> Muskelrelaxantien vom Curare Typ können durch Cholinesterase Hemmer (wie Neostigmin, Physostigmin) antagonisiert werden"
+      "—> Muskelrelaxantien vom Curare Typ können durch Cholinesterase Hemmer (wie Neostigmin, Physostigmin) antagonisiert werden",
+      "—> Succinylcholin kann eine Hyperkaliämie verursachen"
     ],
     "featuredImages": [
       "images/ca28b980-3594-45cc-9e1d-b05f47b18bfc.jpg",
       "images/5d7023dc-4394-4c91-b70d-52e064c990dd.jpg",
       "images/c957f592-c70b-40e9-9e8c-e347cbfbf465.jpg"
-    ]
+    ],
+    "ownQuestions": "Wie verursacht Succenylcholin eine Hyperkaliämie? \nWas setzten nicht-Depolarisierende Muskelrelaxantien frei?"
   },
   {
     "name": "Antianginosa (Koronare Durchblutungsstörungen)",
