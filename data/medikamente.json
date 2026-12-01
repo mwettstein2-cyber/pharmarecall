@@ -1740,9 +1740,9 @@
     "keyFacts": "—> Cocain hemmt nicht die Commt\n—> Ephedrin steigert die Herzfrequenz!\n—> Xylomethazolin hilft nicht bei Hypothonen zuständen!\n—> b2 aktivieren die adenylatcyclase",
     "markedWords": [],
     "images": [
-      "images/bcde04b3-0982-4992-806a-a5da37963e66.jpg",
       "images/086c01f6-8771-4f25-b2ae-2992bbd19a0b.jpg",
-      "images/02a4b460-7ee7-4ee5-8545-b404d8c3e478.jpg"
+      "images/02a4b460-7ee7-4ee5-8545-b404d8c3e478.jpg",
+      "images/4aa07cf5-43df-4645-bc1b-649cf6a8f9df.jpg"
     ],
     "learned": true,
     "id": 1794606601812,
@@ -1796,8 +1796,9 @@
     "audioNotes": [],
     "featuredImages": [
       "images/086c01f6-8771-4f25-b2ae-2992bbd19a0b.jpg",
-      "images/bcde04b3-0982-4992-806a-a5da37963e66.jpg"
-    ]
+      "images/4aa07cf5-43df-4645-bc1b-649cf6a8f9df.jpg"
+    ],
+    "ownQuestions": ""
   },
   {
     "name": "Kinase-Inhibitoren / Zielgerichtete Tumortherapie",
