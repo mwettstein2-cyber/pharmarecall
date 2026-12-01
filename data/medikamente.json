@@ -2837,7 +2837,7 @@
     "name": "Antiarrhythmika",
     "category": "Antiarrhythmika",
     "meds": "Klasse 1 (Blockiert Spannungsgesteuerte Na+ Kanäle)\n  Klasse 1a\n    Ajmalin, Chinidin\n  Klasse 1b\n    Lidocain\n  Klasse 1c\n    Flecainid\nKlasse 3 Antiarrhythmika (blockieren K+ kanäle)\n    Amiodaron, Dronedaron\nAV-Block 2 (Blockt M2 Rezeptoren)\n    Ipatropiumbromid",
-    "keyFacts": "—> Alle klasse 1 antiarrythmika haben ein hohes Proarrhytmogenes Potential\n—> Amiodaron ist Jod haltig, Drohnedaron nicht\n—> Klasse 1 Antiarrhythmika sind negativ Ionotrop\n—> Dronedaron ist bei Herzinsuffiziens kontraindiziert\n—> Ajmalin ist nicht Positiv Inotrop",
+    "keyFacts": "—> Alle klasse 1 antiarrythmika haben ein hohes Proarrhytmogenes Potential, außer lidocain, das hat nur ein kleines\n—> Amiodaron ist Jod haltig, Drohnedaron nicht\n—> Klasse 1 Antiarrhythmika sind negativ Ionotrop\n—> Dronedaron ist bei Herzinsuffiziens kontraindiziert\n—> Ajmalin ist nicht Positiv Inotrop",
     "markedWords": [
       "Dronedaron"
     ],
@@ -2891,7 +2891,7 @@
     "featuredImages": [
       "images/2a99e61c-1cb0-40d2-b74e-8fb62b86466f.jpg"
     ],
-    "ownQuestions": ""
+    "ownQuestions": "Wie wirken Antiarrhytmika der Klasse 1 in bezug auf Proarrhytmik?"
   },
   {
     "name": "Antidepressiva",
