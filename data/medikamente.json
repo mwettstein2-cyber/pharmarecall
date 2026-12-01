@@ -2512,12 +2512,17 @@
         "total": 18,
         "correct": 13,
         "date": "2026-11-24"
+      },
+      {
+        "total": 12,
+        "correct": 10,
+        "date": "2026-12-01"
       }
     ],
     "questionStats": {
-      "total": 18,
-      "correct": 13,
-      "date": "2026-11-24"
+      "total": 12,
+      "correct": 10,
+      "date": "2026-12-01"
     },
     "featuredImages": [
       "images/030475e7-475d-4ed2-9dea-a7964dac775d.jpg"
