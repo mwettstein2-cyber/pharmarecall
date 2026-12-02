@@ -3152,14 +3152,15 @@
     "name": "Anfallssupressiva",
     "category": "Anfallssupressiva",
     "meds": "Bei Antikonvulsiva:\nLamotrigin und Carbamazepin: Natriumkanalblockade.\nEthosuximid: T-Typ-Kalziumkanäle.\nLevetiracetam: synaptisches Vesikelprotein SV2A.\nValproat: mehrere Wirkmechanismen, insbesondere Teratogenität.\nBenzodiazepine: GABA-A-Rezeptor, insbesondere beim Status epilepticus.\nGabapentin und Pregabalin: Alpha-2-Delta-Untereinheit von Kalziumkanälen.",
-    "keyFacts": "",
+    "keyFacts": "—> Prägabalin ist Ausschließlich bei Fokaler Epilepsie indiziert.",
     "markedWords": [],
     "audioNotes": [],
     "markedFacts": [],
     "images": [],
     "featuredImages": [],
     "id": 1795879357102,
-    "reviews": []
+    "reviews": [],
+    "ownQuestions": ""
   },
   {
     "name": "Kortikoide, Schilddrüse, Sexualhormone",
