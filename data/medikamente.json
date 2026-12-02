@@ -920,7 +920,7 @@
         "date": "2026-11-26"
       }
     ],
-    "keyFacts": "—> Ramipril macht keine Glucose Erhöhung bei Langzeittherapie\n—> Enalapril ist gut bei NYHA 1 + Diabetis\n—> Ramipril induziert eine Bradykininerhöhung\n—> ACE Hemmer führen zu einer erhöhung von Bradykinin welches Reizhusten verursachen kann\n—> Candesartan macht keinen Reizhusten\n—> ACE hemmer und Sartane können zu Hyperkaliämien führen, über den selben weg wie die Kalium Sparenden Diuretika",
+    "keyFacts": "—> Ramipril macht keine Glucose Erhöhung bei Langzeittherapie\n—> Enalapril ist gut bei NYHA 1 + Diabetis\n—> Ramipril induziert eine Bradykininerhöhung\n—> ACE Hemmer führen zu einer erhöhung von Bradykinin welches Reizhusten verursachen kann\n—> Candesartan macht keinen Reizhusten\n—> ACE hemmer und Sartane können zu Hyperkaliämien führen, über den selben weg wie die Kalium Sparenden Diuretika\n—> AT1: vasokonstriktorisch, AT2: vasodilatatorisch, Angiotensin wirkt vornehmlich an den AT1 rezeptoren",
     "images": [
       "images/16af2629-4bf8-450b-90dc-bf08eb9a6c13.jpg"
     ],
@@ -937,7 +937,7 @@
     "featuredImages": [
       "images/16af2629-4bf8-450b-90dc-bf08eb9a6c13.jpg"
     ],
-    "ownQuestions": "Wozu können ACE Hemmer und Sartane führen? Hyper oder Hypokaliämie?"
+    "ownQuestions": "Wozu können ACE Hemmer und Sartane führen? Hyper oder Hypokaliämie?\nÜber welchen weg wirkt Renin Vasokonstriktorisch?"
   },
   {
     "name": "Lipidsenker",
