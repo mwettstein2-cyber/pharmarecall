@@ -3165,7 +3165,7 @@
     "category": "Kortikoide, Schilddrüse, Sexualhormone",
     "meds": "Schilddrüsenhormone\n    Levothyroxin T4, Liothyronin T3\nGlukokortikoide\n    Prednisolon, Bedesonid, Dexamethason\nAromataseinhibitoren (Testosteron zu Estrodial wird gehemmt)\n    Anastrozol, Letrozol\nProgesteron Rezeptormodulator\n    Ulipristal\nSynthetische Östrogene\n    Ethinylestradiol\nTPO/Thyreoperoxidase-Hemmer (Hemmen Oxidation von Iod, dadurch kann die Iodierung nicht mehr stattfinden)\n    Thiamazol\nCYP17A1\n    Abirateron (erhöt Aldosteron und Blutdruck)",
     "keyFacts": "—> Glucocortikoide machen keine Thrombopenie, sie Therapieren die Thrombopenie\n—> T4 hat die höhere Konzentration und Halbwertszeit im Körper\n—> T3 ist aktiver und beschleunigt den Stoffwechsel\n—> Schilddrüßenhormone haben ihre Rezeptoren im Zellkern.\n—> Morbus Basedow geht gegen den TSH nicht den Rezeptor von Schilddrüsenhormonen\n—> Dexamethason hat keine Mineralokortikoide Wirkung mehr, allerdings weiterhin eine stoffwechselwirkung\n—> Dexamethason ist das stärkste wirksame Glukokortikoid\n—> Prednisolon ist nicht eigesetzt bei NNR insuffiziens\n—> Ethinylestradiol ist fehl am Platz bei Mono-Hormonersatstherapien\n—> Alle Glukokortikoide steigern das Kardiovaskuläre Risiko und fördern Osteoporose\n—> Ulipristal ist bis 120h nach geschlächtsverkehr einsetzbar",
-    "ownQuestions": "Wie wirkt Thiamazol?\nWie wirkt Anastrozol?\nKönnen Glukokortikoide eine Hyperglykämie auslösen?",
+    "ownQuestions": "Wie wirkt Thiamazol?\nWie wirkt Anastrozol?\nKönnen Glukokortikoide eine Hyperglykämie auslösen?\nWie wirken Glukokortikoide bei Thrombozytopenie?",
     "markedWords": [
       "Dexamethason",
       "TPO/Thyreoperoxidase-Hemmer",
@@ -3173,7 +3173,8 @@
     ],
     "audioNotes": [],
     "markedFacts": [
-      "—> Alle Glukokortikoide steigern das Kardiovaskuläre Risiko und fördern Osteoporose"
+      "—> Alle Glukokortikoide steigern das Kardiovaskuläre Risiko und fördern Osteoporose",
+      "—> Glucocortikoide machen keine Thrombopenie, sie Therapieren die Thrombopenie"
     ],
     "images": [
       "images/fb32e864-e7a9-45eb-85d5-b7b7639a81a9.jpg"
