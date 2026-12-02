@@ -2766,7 +2766,9 @@
       "Tadalafil"
     ],
     "audioNotes": [],
-    "markedFacts": [],
+    "markedFacts": [
+      "—> Ramipril wird nicht eingesetzt bei Pulmonaler Hyperthermie"
+    ],
     "images": [
       "images/ac095c0e-8f08-4017-b494-13a0b7dc0df5.jpg"
     ],
@@ -2832,7 +2834,7 @@
     "featuredImages": [
       "images/ac095c0e-8f08-4017-b494-13a0b7dc0df5.jpg"
     ],
-    "ownQuestions": "Wofür werden Macitentan, Bosentan, Riociguat eingesetzt?"
+    "ownQuestions": "Wofür werden Macitentan, Bosentan, Riociguat eingesetzt?\nWas setzt man nicht ein bei Pulmonaler Hyperthonie?"
   },
   {
     "name": "Antiarrhythmika",
