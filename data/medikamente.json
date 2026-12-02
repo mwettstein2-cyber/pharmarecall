@@ -1936,14 +1936,15 @@
     "name": "Gicht",
     "category": "Gicht",
     "meds": "Urikostatika:\n  Xanthinoxidase Hemmer:\n    Allopurinol, Febuxostat\nUrolytika:\n    Rasburicase\nColchicin (Hemmt Neutros)\nUrikosurika:\n    Benzbromaron\nAnti-IL-1-beta \n    Canakinumab",
-    "keyFacts": "—> Xanthionoxidase Verstoffwechselt 6MP nicht\n—> Canakinumab wird bei einem akuten Gichtanfall eingesetzt\n—> Febuxostat wird nicht Empfohlen bei KHK\n—> Allopurinol hemmt den abbau von Azathioprin",
+    "keyFacts": "—> Xanthionoxidase Verstoffwechselt Allopurinol, und nicht 6MP \n—> Canakinumab wird bei einem akuten Gichtanfall eingesetzt\n—> Febuxostat wird nicht Empfohlen bei KHK\n—> Allopurinol hemmt den abbau von Azathioprin",
     "markedWords": [
       "Canakinumab",
       "Colchicin"
     ],
     "markedFacts": [
       "Febuxostat wird nicht Empfohlen bei KHK",
-      "Canakinumab wird bei einem akuten Gichtanfall eingesetzt"
+      "Canakinumab wird bei einem akuten Gichtanfall eingesetzt",
+      "Xanthionoxidase Verstoffwechselt Allopurinol, und nicht 6MP"
     ],
     "images": [
       "images/db274b74-3b26-43b0-aeef-8f74dea80400.jpg"
@@ -1991,7 +1992,7 @@
     "featuredImages": [
       "images/db274b74-3b26-43b0-aeef-8f74dea80400.jpg"
     ],
-    "ownQuestions": "Wo ist Febuxastat nicht empfohlen?"
+    "ownQuestions": "Wo ist Febuxastat nicht empfohlen?\nWas verstoffwechselt die Xanthinoxidase nicht?"
   },
   {
     "name": "Osteoporose und Kalziumhomöostase",
