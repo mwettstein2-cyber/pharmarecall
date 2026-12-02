@@ -3122,12 +3122,13 @@
     "name": "Antibiotika",
     "category": "Antibiotika",
     "meds": "Bektereostatisch\n    Chloramphenicol\n    Linezolid\n    Erythromycin und Azithromycin\n    Clarithromycin\nBakterizid\n    Ciprofloxacin\n    Penicillin G,V\n    Colistin\n    Ceftazidin\n  b-Lactamase\n  Gyrasehemmer\n  Baktereolytisch\n    Meropenem",
-    "keyFacts": "—> Penicillin G ist potenter als V\n—> Penecilin G ist nicht säurelabil\n—> Pifmecillinam hemmt nicht die b-lactamase\n—> Sulfamethoxazol macht keine Hyperglykämie und hemmt nicht die Dihydrofolreduktase\n—> Meropenem gibt man bei Pseudomonas, es hemmt nicht die Dehydropeptidase\n—> Colistin geht gegen die Zellmembran vor\n—> Ceftazidin kann nicht oral verabreicht werden\n—> b-Lactamase spaltet den b-Lactamring",
+    "keyFacts": "—> Penicillin G ist potenter als V\n—> Penecilin G ist nicht säurelabil\n—> Pifmecillinam hemmt nicht die b-lactamase\n—> Sulfamethoxazol macht keine Hyperglykämie und hemmt nicht die Dihydrofolsäurereduktase\n—> Meropenem gibt man bei Pseudomonas, es hemmt nicht die Dehydropeptidase\n—> Colistin geht gegen die Zellmembran vor\n—> Ceftazidin kann nicht oral verabreicht werden\n—> b-Lactamase spaltet den b-Lactamring",
     "markedWords": [],
     "audioNotes": [],
     "markedFacts": [
       "—> Colistin geht gegen die Zellmembran vor",
-      "—> Meropenem gibt man bei Pseudomonas"
+      "—> Meropenem gibt man bei Pseudomonas",
+      "Sulfamethoxazol macht keine Hyperglykämie und hemmt nicht die Dihydrofolreduktase"
     ],
     "images": [
       "images/3563ffcd-595c-4b86-9da1-a6f15f1a8072.jpg"
